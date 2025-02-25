@@ -1,6 +1,6 @@
 # 💫 About Me:
 
-I'm currently working @ MSX International Techservices S.L. as a Functional Marketing Analyst<br>I'm also working with Python on some personal projects<br>I'm looking to expand my Python development and automation knowledge<br>Looking up for team working 
+I'm currently working @ Indra as a Functional Engineer<br>I'm also working with Python on some personal projects<br>I'm looking to expand my Python development and automation knowledge<br>Looking up for team working 
 
 [![roadmap.sh](https://roadmap.sh/card/wide/664f02d1d6b907c7f770105f?variant=dark)](https://roadmap.sh)
 
